@@ -1,0 +1,156 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-image: url(images/images.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.parent-div{
+    width: 600px;
+    margin: auto;
+    text-align: center;
+    padding: 20px 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+h1{
+    font-size: 40px;
+    font-weight: bolder;
+    margin-bottom: 17px;
+}
+
+#recipeInput{
+    width: 90%;
+    height: 30px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+button{
+    display: block;
+    margin: auto;
+    font-size: 18px;
+    padding: 8px 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    color: white;
+    background-color: green;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+button:hover{
+    background-color: rgb(8, 150, 8);
+}
+
+
+
+
+
+
+
+/* =======================
+   RESPONSIVE DESIGN
+   ======================= */
+
+/* Large Tablets & Small Laptops */
+@media (max-width: 1024px) {
+    .parent-div {
+        width: 80%;
+        padding: 20px;
+        margin-top: 40px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    #recipeInput {
+        font-size: 16px;
+        height: 32px;
+    }
+
+    button {
+        font-size: 17px;
+        padding: 8px 14px;
+    }
+}
+
+
+/* Tablets */
+@media (max-width: 768px) {
+    .parent-div {
+        width: 90%;
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #recipeInput {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    button {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+    body {
+        background-size: cover;
+        background-position: center;
+    }
+
+    .parent-div {
+        width: 95%;
+        padding: 15px;
+        margin-top: 35px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    #recipeInput {
+        width: 100%;
+        height: 32px;
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+
+    button {
+        width: 100%;
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    #showRecipeResult div {
+        margin-bottom: 20px;
+    }
+
+    #showRecipeResult img {
+        border-radius: 8px;
+    }
+
+    p {
+        font-size: 14px;
+        text-align: justify;
+    }
+}
